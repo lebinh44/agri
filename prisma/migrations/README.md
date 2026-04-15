@@ -1,0 +1,3 @@
+-- prisma/migrations/README.md
+-- Run: npx prisma migrate dev --name init
+-- This creates the initial migration from schema.prisma
