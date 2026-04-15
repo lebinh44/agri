@@ -1,0 +1,221 @@
+{
+    "common": {
+        "search": "Tìm Kiếm",
+        "filter": "Bộ Lọc",
+        "category": "Danh Mục",
+        "all_categories": "Tất cả danh mục",
+        "status": "Trạng Thái",
+        "actions": "Hành Động",
+        "export": "Xuất",
+        "export_excel": "Xuất Excel",
+        "export_report": "Xuất Báo Cáo",
+        "import": "Nhập",
+        "apply_filter": "Lọc",
+        "clear_filter": "Xóa bộ lọc",
+        "edit": "Chỉnh sửa",
+        "delete": "Xóa",
+        "view_detail": "Xem Chi Tiết",
+        "no_results": "Không tìm thấy kết quả",
+        "try_other_keyword": "Thử tìm kiếm với từ khóa khác"
+    },
+    "stock_status": {
+        "critical": "Cảnh báo",
+        "warning": "Cần nhập",
+        "normal": "Bình thường"
+    },
+    "debt_status": {
+        "paid_full": "Thanh toán đủ",
+        "overdue": "Quá hạn",
+        "in_debt": "Có nợ"
+    },
+    "invoice_status": {
+        "paid": "Đã thanh toán",
+        "unpaid": "Chưa thanh toán",
+        "partial": "Thanh toán từng phần"
+    },
+    "sidebar": {
+        "app_name": "NongTech",
+        "app_subtitle": "Quản lý nông sản",
+        "nav": {
+            "dashboard": "Dashboard",
+            "pos": "POS",
+            "products": "Sản phẩm",
+            "inventory": "Kho hàng",
+            "customers": "Khách hàng",
+            "orders": "Đơn Hàng",
+            "reports": "Báo cáo"
+        },
+        "logged_in_as": "Đăng nhập:",
+        "logout": "Đăng xuất"
+    },
+    "dashboard": {
+        "page_title": "Dashboard",
+        "page_subtitle": "Tổng quan kinh doanh hôm nay",
+        "kpi": {
+            "revenue_week": "Doanh Thu Tuần",
+            "revenue_week_subtitle": "Tăng từ tuần trước",
+            "orders": "Tổng Đơn Hàng",
+            "orders_subtitle": "Trong 7 ngày",
+            "customers": "Khách Hàng Hoạt Động",
+            "customers_subtitle": "Khách hàng ghi danh",
+            "alerts": "Sản Phẩm Cảnh Báo",
+            "alerts_subtitle": "Cần nhập kho"
+        },
+        "chart": {
+            "revenue_title": "Doanh Thu 7 Ngày",
+            "revenue_desc": "Biểu đồ doanh thu hàng ngày",
+            "revenue_series": "Doanh thu",
+            "qty_sold": "Số lượng bán"
+        },
+        "stock_alert": {
+            "title": "Cảnh Báo Hàng",
+            "desc": "Sản phẩm cần nhập kho"
+        },
+        "top_products": {
+            "title": "Top 5 Sản Phẩm Bán Chạy",
+            "desc": "Những sản phẩm có doanh số cao nhất"
+        }
+    },
+    "product": {
+        "page_title": "Quản Lý Sản Phẩm",
+        "add": "Thêm Sản Phẩm",
+        "import": "Nhập",
+        "export": "Xuất",
+        "search_placeholder": "Tìm kiếm theo tên hoặc danh mục...",
+        "table_title": "Danh Sách Sản Phẩm",
+        "col_product": "Sản Phẩm",
+        "col_category": "Danh Mục",
+        "col_price": "Giá",
+        "col_stock": "Tồn Kho",
+        "empty_title": "Không tìm thấy sản phẩm",
+        "empty_desc": "Thử tìm kiếm với từ khóa khác"
+    },
+    "inventory": {
+        "page_title": "Quản Lý Kho Hàng",
+        "page_subtitle": "Giám sát tồn kho và nhập/xuất hàng",
+        "add_stock": "Nhập Kho",
+        "import_goods": "Nhập Hàng",
+        "kpi": {
+            "total_value": "Tổng Giá Trị Kho",
+            "products": "Sản Phẩm",
+            "low_stock": "Hàng Cần Nhập",
+            "low_stock_subtitle": "Sản phẩm dưới mức cảnh báo"
+        },
+        "filter_low_stock_only": "Chỉ hiện hàng cần nhập",
+        "table_title": "Chi Tiết Kho Hàng",
+        "col_product": "Sản Phẩm",
+        "col_category": "Danh Mục",
+        "col_stock": "Tồn Kho",
+        "col_min": "Min",
+        "col_progress": "Tiến Độ",
+        "col_value": "Giá Trị",
+        "restocked_label": "Nhập:"
+    },
+    "customer": {
+        "page_title": "Quản Lý Khách Hàng",
+        "page_subtitle": "Quản lý khách hàng và theo dõi nợ tiền",
+        "add": "Thêm Khách Hàng",
+        "kpi": {
+            "total": "Tổng Khách Hàng",
+            "total_debt": "Tổng Nợ Tiền",
+            "debtors": "Khách Hàng Nợ"
+        },
+        "tab_list": "Danh Sách Khách Hàng",
+        "tab_debt": "Quản Lý Nợ Tiền",
+        "search_placeholder": "Tìm kiếm theo tên, điện thoại hoặc địa chỉ...",
+        "table_title": "Danh Sách Khách Hàng",
+        "col_name": "Tên Khách",
+        "col_contact": "Liên Hệ",
+        "col_address": "Địa Chỉ",
+        "col_debt": "Nợ Hiện Tại",
+        "col_credit_limit": "Hạn Mức Tín Dụng",
+        "debt_current": "Nợ Hiện Tại",
+        "debt_limit": "Hạn Mức",
+        "debt_remaining": "Còn Lại",
+        "record_payment": "Ghi Thanh Toán",
+        "no_debtors": "Không có khách hàng nợ tiền"
+    },
+    "pos": {
+        "page_title": "Bán Hàng (POS)",
+        "page_subtitle": "Hệ thống bán hàng nhanh",
+        "search_title": "Tìm Kiếm Sản Phẩm",
+        "search_placeholder": "Nhập tên hoặc danh mục sản phẩm...",
+        "stock_warning": "Cảnh báo",
+        "customer_info_title": "Thông Tin Khách",
+        "customer_name_placeholder": "Tên khách hàng",
+        "cart_title": "Giỏ Hàng ({count})",
+        "cart_empty": "Giỏ hàng trống",
+        "discount_title": "Chiết Khấu",
+        "subtotal": "Tạm tính:",
+        "discount_line": "Giảm giá:",
+        "total": "Tổng cộng:",
+        "clear": "Xóa",
+        "checkout": "Thanh Toán"
+    },
+    "order": {
+        "page_title": "Quản Lý Đơn Hàng",
+        "page_subtitle": "Lịch sử giao dịch và theo dõi thanh toán",
+        "search_placeholder": "Tìm theo tên khách hoặc mã đơn...",
+        "all_statuses": "Tất cả trạng thái",
+        "tab_all": "Tất cả",
+        "empty_desc": "Chưa có đơn hàng nào phù hợp",
+        "walk_in_customer": "Khách lẻ",
+        "kpi": {
+            "total_orders": "Tổng Đơn Hàng",
+            "total_orders_subtitle": "Tất cả thời gian",
+            "total_revenue": "Tổng Doanh Thu",
+            "total_unpaid": "Còn Nợ",
+            "total_unpaid_subtitle": "Chưa thu được"
+        },
+        "col_id": "Mã Đơn",
+        "col_customer": "Khách Hàng",
+        "col_date": "Thời Gian",
+        "col_payment_method": "Hình Thức",
+        "col_total": "Tổng Tiền",
+        "col_paid": "Đã Trả",
+        "col_remaining": "Còn Nợ",
+        "col_status": "Trạng Thái",
+        "detail_title": "Chi Tiết Đơn Hàng",
+        "section_info": "Thông tin đơn hàng",
+        "section_items": "Danh Sách Hàng Hóa",
+        "section_payment": "Thanh Toán",
+        "staff": "Nhân viên",
+        "pay_invoice": "Thu Tiền",
+        "pay_dialog_title": "Ghi Nhận Thanh Toán",
+        "pay_amount_label": "Số tiền thu (VNĐ)",
+        "pay_confirm": "Xác Nhận Thu",
+        "paying": "Đang xử lý...",
+        "cancel": "Hủy",
+        "pay_success": "Ghi nhận thanh toán thành công",
+        "pay_error": "Không thể ghi nhận thanh toán"
+    },
+    "report": {
+        "page_title": "Báo Cáo & Thống Kê",
+        "page_subtitle": "Phân tích doanh số, doanh thu và tình hình thanh toán",
+        "kpi": {
+            "total_revenue": "Tổng Doanh Thu",
+            "total_revenue_subtitle": "7 ngày qua",
+            "total_invoices": "Tổng Hóa Đơn",
+            "paid": "Đã Thanh Toán",
+            "unpaid": "Chưa Thanh Toán"
+        },
+        "chart": {
+            "revenue_title": "Xu Hướng Doanh Thu",
+            "revenue_desc": "Biểu đồ doanh thu 7 ngày",
+            "invoice_title": "Tình Trạng Hóa Đơn",
+            "invoice_desc": "Phân bố trạng thái thanh toán",
+            "top_products_title": "Top 5 Sản Phẩm Bán Chạy",
+            "top_products_desc": "Những sản phẩm có doanh số cao nhất",
+            "qty_sold": "Số lượng bán",
+            "revenue_vnd": "Doanh thu (VND)"
+        },
+        "category_table": {
+            "title": "Doanh Số Theo Danh Mục",
+            "desc": "Chi tiết bán hàng từng danh mục",
+            "col_category": "Danh Mục",
+            "col_qty": "Số Lượng",
+            "col_revenue": "Doanh Thu",
+            "col_percent": "% Tổng"
+        }
+    }
+}

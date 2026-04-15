@@ -1,0 +1,221 @@
+{
+    "common": {
+        "search": "Search",
+        "filter": "Filter",
+        "category": "Category",
+        "all_categories": "All categories",
+        "status": "Status",
+        "actions": "Actions",
+        "export": "Export",
+        "export_excel": "Export Excel",
+        "export_report": "Export Report",
+        "import": "Import",
+        "apply_filter": "Filter",
+        "clear_filter": "Clear filters",
+        "edit": "Edit",
+        "delete": "Delete",
+        "view_detail": "View Detail",
+        "no_results": "No results found",
+        "try_other_keyword": "Try searching with a different keyword"
+    },
+    "stock_status": {
+        "critical": "Critical",
+        "warning": "Low Stock",
+        "normal": "Normal"
+    },
+    "debt_status": {
+        "paid_full": "Paid in Full",
+        "overdue": "Overdue",
+        "in_debt": "In Debt"
+    },
+    "invoice_status": {
+        "paid": "Paid",
+        "unpaid": "Unpaid",
+        "partial": "Partial Payment"
+    },
+    "sidebar": {
+        "app_name": "NongTech",
+        "app_subtitle": "Agricultural store",
+        "nav": {
+            "dashboard": "Dashboard",
+            "pos": "POS",
+            "products": "Products",
+            "inventory": "Inventory",
+            "customers": "Customers",
+            "orders": "Orders",
+            "reports": "Reports"
+        },
+        "logged_in_as": "Logged in:",
+        "logout": "Logout"
+    },
+    "dashboard": {
+        "page_title": "Dashboard",
+        "page_subtitle": "Today's business overview",
+        "kpi": {
+            "revenue_week": "Weekly Revenue",
+            "revenue_week_subtitle": "Increase from last week",
+            "orders": "Total Orders",
+            "orders_subtitle": "In 7 days",
+            "customers": "Active Customers",
+            "customers_subtitle": "Registered customers",
+            "alerts": "Stock Alerts",
+            "alerts_subtitle": "Need to restock"
+        },
+        "chart": {
+            "revenue_title": "7-Day Revenue",
+            "revenue_desc": "Daily revenue chart",
+            "revenue_series": "Revenue",
+            "qty_sold": "Quantity Sold"
+        },
+        "stock_alert": {
+            "title": "Stock Warnings",
+            "desc": "Products that need restocking"
+        },
+        "top_products": {
+            "title": "Top 5 Best Selling Products",
+            "desc": "Products with the highest sales"
+        }
+    },
+    "product": {
+        "page_title": "Product Management",
+        "add": "Add Product",
+        "import": "Import",
+        "export": "Export",
+        "search_placeholder": "Search by name or category...",
+        "table_title": "Product List",
+        "col_product": "Product",
+        "col_category": "Category",
+        "col_price": "Price",
+        "col_stock": "Stock",
+        "empty_title": "No products found",
+        "empty_desc": "Try searching with a different keyword"
+    },
+    "inventory": {
+        "page_title": "Inventory Management",
+        "page_subtitle": "Monitor stock and manage imports/exports",
+        "add_stock": "Add to Inventory",
+        "import_goods": "Import Goods",
+        "kpi": {
+            "total_value": "Total Inventory Value",
+            "products": "Products",
+            "low_stock": "Low Stock Items",
+            "low_stock_subtitle": "Products below alert level"
+        },
+        "filter_low_stock_only": "Show only low stock items",
+        "table_title": "Inventory Details",
+        "col_product": "Product",
+        "col_category": "Category",
+        "col_stock": "Stock",
+        "col_min": "Min",
+        "col_progress": "Progress",
+        "col_value": "Value",
+        "restocked_label": "Restocked:"
+    },
+    "customer": {
+        "page_title": "Customer Management",
+        "page_subtitle": "Manage customers and track debt",
+        "add": "Add Customer",
+        "kpi": {
+            "total": "Total Customers",
+            "total_debt": "Total Debt",
+            "debtors": "Customers in Debt"
+        },
+        "tab_list": "Customer List",
+        "tab_debt": "Debt Management",
+        "search_placeholder": "Search by name, phone, or address...",
+        "table_title": "Customer List",
+        "col_name": "Customer Name",
+        "col_contact": "Contact",
+        "col_address": "Address",
+        "col_debt": "Current Debt",
+        "col_credit_limit": "Credit Limit",
+        "debt_current": "Current Debt",
+        "debt_limit": "Credit Limit",
+        "debt_remaining": "Remaining",
+        "record_payment": "Record Payment",
+        "no_debtors": "No customers in debt"
+    },
+    "pos": {
+        "page_title": "Sales (POS)",
+        "page_subtitle": "Quick sales system",
+        "search_title": "Search Products",
+        "search_placeholder": "Enter product name or category...",
+        "stock_warning": "Warning",
+        "customer_info_title": "Customer Info",
+        "customer_name_placeholder": "Customer name",
+        "cart_title": "Cart ({count})",
+        "cart_empty": "Cart is empty",
+        "discount_title": "Discount",
+        "subtotal": "Subtotal:",
+        "discount_line": "Discount:",
+        "total": "Total:",
+        "clear": "Clear",
+        "checkout": "Checkout"
+    },
+    "order": {
+        "page_title": "Order Management",
+        "page_subtitle": "Transaction history and payment tracking",
+        "search_placeholder": "Search by customer name or order ID...",
+        "all_statuses": "All statuses",
+        "tab_all": "All",
+        "empty_desc": "No matching orders found",
+        "walk_in_customer": "Walk-in Customer",
+        "kpi": {
+            "total_orders": "Total Orders",
+            "total_orders_subtitle": "All time",
+            "total_revenue": "Total Revenue",
+            "total_unpaid": "Outstanding Debt",
+            "total_unpaid_subtitle": "Uncollected amount"
+        },
+        "col_id": "Order ID",
+        "col_customer": "Customer",
+        "col_date": "Date",
+        "col_payment_method": "Payment",
+        "col_total": "Total",
+        "col_paid": "Paid",
+        "col_remaining": "Remaining",
+        "col_status": "Status",
+        "detail_title": "Order Detail",
+        "section_info": "Order information",
+        "section_items": "Items",
+        "section_payment": "Payment",
+        "staff": "Staff",
+        "pay_invoice": "Collect Payment",
+        "pay_dialog_title": "Record Payment",
+        "pay_amount_label": "Amount to collect (VND)",
+        "pay_confirm": "Confirm Payment",
+        "paying": "Processing...",
+        "cancel": "Cancel",
+        "pay_success": "Payment recorded successfully",
+        "pay_error": "Failed to record payment"
+    },
+    "report": {
+        "page_title": "Reports & Analytics",
+        "page_subtitle": "Analyze sales, revenue, and payment status",
+        "kpi": {
+            "total_revenue": "Total Revenue",
+            "total_revenue_subtitle": "Last 7 days",
+            "total_invoices": "Total Invoices",
+            "paid": "Paid",
+            "unpaid": "Unpaid"
+        },
+        "chart": {
+            "revenue_title": "Revenue Trend",
+            "revenue_desc": "7-day revenue chart",
+            "invoice_title": "Invoice Status",
+            "invoice_desc": "Payment status distribution",
+            "top_products_title": "Top 5 Best Selling Products",
+            "top_products_desc": "Products with the highest sales",
+            "qty_sold": "Quantity Sold",
+            "revenue_vnd": "Revenue (VND)"
+        },
+        "category_table": {
+            "title": "Sales by Category",
+            "desc": "Sales breakdown by category",
+            "col_category": "Category",
+            "col_qty": "Quantity",
+            "col_revenue": "Revenue",
+            "col_percent": "% Total"
+        }
+    }
+}
